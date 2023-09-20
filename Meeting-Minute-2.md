@@ -1,9 +1,25 @@
+# Meeting Agenda 2
+
+Date/Location: 10-09-2023 at 9.00 PM  on Google Meet,
+Start Time: 9.00 PM,
+End Time: 10:00 PM
+
+## Decisions
+
+* Discussion about the Use case & Class Diagram
+* Every team member should generate at least one sequence diagram from their assigned * * two features of the project
+* Assigned one team member for the Expanded use cases
+* Creating Meeting Agenda 2 
+* Creating Meeting Minute 2
+## Action
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
+
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
@@ -638,89 +654,13 @@ href="file:///C:/Users/Asus/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><![endif]-->
+</xml>
 
-<!--[if gte mso 10]>
 
-<![endif]-->
 </head>
 
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;font-family:"Courier New";
-mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-line-height:150%;tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
-"Courier New";mso-fareast-font-family:"Times New Roman"'>Date/Location: </span><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>15</span></span><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
-"Courier New";mso-fareast-font-family:"Times New Roman"'>-08-2023, Google Meet<o:p></o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-line-height:150%;tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
-"Courier New";mso-fareast-font-family:"Times New Roman"'>Attendees: </span><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>DDP,
-SK, SIF, TIS, MHN</span></span><span style='font-size:12.0pt;mso-bidi-font-size:
-10.0pt;line-height:150%;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-line-height:150%;tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
-"Courier New";mso-fareast-font-family:"Times New Roman"'>Start Time: 9.00 PM<o:p></o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-line-height:150%;tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
-"Courier New";mso-fareast-font-family:"Times New Roman"'>End Time: 10:00 PM<o:p></o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
-style='font-size:12.0pt;mso-bidi-font-size:10.0pt;font-family:"Courier New";
-mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><b
-style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;mso-bidi-font-size:
-10.0pt;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'>Decisions<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-background:white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#1F2328'>Discussion about the
-Use case &amp; Class Diagram<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:3.0pt;mso-margin-bottom-alt:auto;
-background:white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#1F2328'>Every team member
-should generate at least one sequence diagram from their assigned two features
-of the project<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:3.0pt;mso-margin-bottom-alt:auto;
-background:white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#1F2328'>Assigned one team
-member for the Expanded use cases<o:p></o:p></span></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><b
-style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;mso-bidi-font-size:
-10.0pt;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'>Creating
-Meeting Agenda 2 <o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><b
-style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;mso-bidi-font-size:
-10.0pt;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'>Creating
-Meeting Minute 2<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><b
-style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;mso-bidi-font-size:
-10.0pt;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></b></p>
 
 <p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
 style='font-size:13.0pt;mso-bidi-font-size:11.0pt'><o:p>&nbsp;</o:p></span></p>
@@ -738,10 +678,8 @@ Meeting Minute 2 | SK | 20/09/2023
 
 
 
-<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
-style='font-size:13.0pt;mso-bidi-font-size:11.0pt'><o:p>&nbsp;</o:p></span></p>
-
 <!--EndFragment-->
 </body>
 
 </html>
+
