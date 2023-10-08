@@ -12,4 +12,6 @@
 ## Payment UI
 <img width="1280" alt="Payment_UI" src="https://github.com/diptodp/DATANET-An-ISP-Management-Website/assets/79151491/9027ba1c-6d55-434e-8ce4-45e865526711">
 
+## Admin Login
+![admin](https://github.com/diptodp/DATANET-An-ISP-Management-Website/assets/107674194/694c40c8-af6a-43a0-bd37-10a9e345785d)
 
