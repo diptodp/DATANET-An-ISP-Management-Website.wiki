@@ -69,4 +69,18 @@ Postcondition:
 Exception:
 *  If the customer is not logged in, they will be prompted to log in before they can select a plan.
 
+## Use Case Title: View Customer Profile
+Actor: Admin
+
+Scenario/Description: The admin wants to view the profile of a specific customer.
+
+ Precondition:
+* The admin is logged into the ISP management website and has selected a customer from the list of customers.
+
+Postcondition:
+* The admin can view the profile of the selected customer, including their contact information, service plan, and account status.
+
+Exception:
+* If the admin is not logged in or has not selected a customer, they will be prompted to do so before they can view the customer's profile.
+
 
