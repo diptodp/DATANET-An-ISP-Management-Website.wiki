@@ -97,4 +97,20 @@ Postcondition:
 Exception:
 * If the admin is not logged in or has not selected a complaint, they will be prompted to do so before they can assign the complaint.
 
+## Use Case Title: File Complaint
+Actor: ustomer
+
+Scenario/Description: If customer wants to file a complaint against any issue.
+
+ Precondition:
+* The customer is logged into the customer complaint system.
+* Customer must have to registered.
+
+Postcondition:
+* The customer has filed a complaint with the company.
+
+Exception:
+* The customer is not eligible to file a complaint. For example, the customer may have an outstanding balance or may have violated the ISP's terms of service.
+* The complaint is not specific enough. For example, the customer may simply say that they are unhappy with their service without providing any specific details about the problem.
+
 
