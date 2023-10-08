@@ -13,5 +13,21 @@ The customer wants to view their billing history.
  Exception:
  * If the customer is not logged in, they will be prompted to log in before they can view their billing history.
 
+## Use Case Title: Pay Bill Online
+Actor: Customer
+
+Scenario/Description: The customer wants to pay their ISP bill online through an online payment gateway.
+
+ Precondition:
+* The customer is logged into the ISP management website and has a valid payment method on file.
+
+Postcondition:
+* The customer has paid their ISP bill and their account is up to date.
+
+Exception:
+*  If the customer is not logged in or does not have a valid payment method on file, they will be prompted to do so before they can pay their bill online.
+
+
+
 
 
