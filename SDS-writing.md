@@ -83,4 +83,18 @@ Postcondition:
 Exception:
 * If the admin is not logged in or has not selected a customer, they will be prompted to do so before they can view the customer's profile.
 
+## Use Case Title: Assign Complaint
+Actor: Admin
+
+Scenario/Description: The admin wants to assign a complaint to a specific employee.
+
+ Precondition:
+* The admin is logged into the ISP management website and has selected a complaint from the list of complaints.
+
+Postcondition:
+* The complaint has been assigned to the selected employee and the employee has been notified of the assignment.
+
+Exception:
+* If the admin is not logged in or has not selected a complaint, they will be prompted to do so before they can assign the complaint.
+
 
