@@ -27,7 +27,19 @@ Postcondition:
 Exception:
 *  If the customer is not logged in or does not have a valid payment method on file, they will be prompted to do so before they can pay their bill online.
 
+## Use Case Title: View Network Usage
+Actor: Employee, Admin
 
+Scenario/Description: The employee or Admin wants to view the network usage of a specific customer.
+
+ Precondition:
+* The employee and admin is logged into the ISP management website and has selected a customer from the list of customers.
+
+Postcondition:
+* The employee and Admin can view the network usage of the selected customer, including the total amount of data used, the types of applications used, and the peak times of usage.
+
+Exception:
+*  If the employee is not logged in or has not selected a customer, they will be prompted to do so before they can view the customer's network usage.
 
 
 
