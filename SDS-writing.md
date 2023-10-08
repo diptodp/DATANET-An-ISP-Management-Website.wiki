@@ -55,4 +55,18 @@ Postcondition:
 Exception:
 *  If the employee is not logged in or has not selected a customer, they will be prompted to do so before they can manage the customer's account.
 
+## Use Case Title: Choose Pack
+Actor: Customer
+
+Scenario/Description: The customer wants to select an internet service plan.
+
+ Precondition:
+* The customer is logged into the ISP management website.
+
+Postcondition:
+* The customer has selected an internet service plan and can proceed to checkout.
+
+Exception:
+*  If the customer is not logged in, they will be prompted to log in before they can select a plan.
+
 
