@@ -8,8 +8,7 @@
 ![Untitled](https://github.com/diptodp/DATANET-An-ISP-Management-Website/assets/79151491/82b704ea-05b4-41c8-8c7b-a2723b5132e7)
 ## Payment UI
 <img width="1280" alt="Payment_UI" src="https://github.com/diptodp/DATANET-An-ISP-Management-Website/assets/79151491/9027ba1c-6d55-434e-8ce4-45e865526711">
-## Customer Complaint List
-<img width="1440" alt="Screenshot 2023-10-08 at 8 43 19 PM" src="https://github.com/diptodp/DATANET-An-ISP-Management-Website/assets/79151491/0292a0ec-3c7e-46df-8ae4-a760cf8f46b5">
+
 
 
 
