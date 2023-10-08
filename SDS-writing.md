@@ -41,5 +41,18 @@ Postcondition:
 Exception:
 *  If the employee is not logged in or has not selected a customer, they will be prompted to do so before they can view the customer's network usage.
 
+## Use Case Title: Manage Customer Accounts
+Actor: Employee, Admin
+
+Scenario/Description: If the employee and Admin wants to manage a customer's account, such as changing their service plan, suspending their service, or terminating their service.
+
+ Precondition:
+* The employee and Admin is logged into the ISP management website and has selected a customer from the list of customers.
+
+Postcondition:
+* The employee has made the necessary changes to the customer's account.
+
+Exception:
+*  If the employee is not logged in or has not selected a customer, they will be prompted to do so before they can manage the customer's account.
 
 
